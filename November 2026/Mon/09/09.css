@@ -1,0 +1,51 @@
+* {
+  background: #1d025e;
+  margin: 0px;
+  body {
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  * > * {
+    margin: 280px;
+    position: absolute;
+    background: #469dba;
+  }
+  * > *::after,
+  *::before {
+    content: '';
+    background: #1d025e;
+    position: absolute;
+  }
+}
+p {
+  width: 50px;
+  height: 90px;
+  top: 25px;
+}
+
+div {
+  width: 250px;
+  height: 140px;
+  top: 125px;
+  &::after {
+    width: 150px;
+    height: 40px;
+    background: #1d025e;
+    position: absolute;
+    top: 50px;
+    left: 50px;
+  }
+  &::before {
+    width: 70px;
+    height: 60px;
+    left: 90px;
+    background-image: radial-gradient(
+      circle at center 25px,
+      #469dba 25px,
+      transparent 20px
+    );
+  }
+}
