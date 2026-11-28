@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #479abf;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+p {
+  width: 50px;
+  height: 20px;
+  position: relative;
+
+  &,
+  &::after,
+  &::before {
+    background: #394257;
+    border-radius: 10px;
+  }
+  &::after,
+  &::before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 50px;
+  }
+  &::after {
+    top: -75px;
+    left: 15px;
+    box-shadow: 0 120px #394257;
+  }
+  &::before {
+    left: 75px;
+    top: -15px;
+    box-shadow: -120px 0 #394257;
+  }
+}
