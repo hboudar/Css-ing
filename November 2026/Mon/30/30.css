@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #0b1e41;
+  &,
+  div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+div {
+  width: 230px;
+  height: 113px;
+  border-top: 20px solid #8d3f63;
+  border-bottom: 20px solid #8d3f63;
+  gap: 10px;
+}
+
+p {
+  height: 75px;
+  width: 85px;
+  background: #8d3f63;
+}
+[a] {
+  border-radius: 50px 0px 0px 50px;
+}
+[b] {
+  border-radius: 0px 50px 50px 0px;
+}
