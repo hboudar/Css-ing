@@ -19,13 +19,19 @@ Let's see how far CSS can go. 🚀
 
 
 <details>
+<summary>📅 December 2026</summary>
+
+</details>
+
+<details>
 <summary>📅 November 2026</summary>
 
-### Mon: 02/November, 16/November
+### Mon: 02/November, 09/November, 16/November
 
 <table>
 <tr>
 <td><a href="./November%202026/Mon/02"><img src="./November%202026/Mon/02/02..png" width="200"></a></td>
+<td><a href="./November%202026/Mon/09"><img src="./November%202026/Mon/09/09.png" width="200"></a></td>
 <td><a href="./November%202026/Mon/16"><img src="./November%202026/Mon/16/16.png" width="200"></a></td>
 </tr>
 </table>
@@ -57,13 +63,14 @@ Let's see how far CSS can go. 🚀
 </tr>
 </table>
 
-### Fri: 06/November, 13/November, 20/November
+### Fri: 06/November, 13/November, 20/November, 27/November
 
 <table>
 <tr>
 <td><a href="./November%202026/Fri/06"><img src="./November%202026/Fri/06/06.png" width="200"></a></td>
 <td><a href="./November%202026/Fri/13"><img src="./November%202026/Fri/13/13.png" width="200"></a></td>
 <td><a href="./November%202026/Fri/20"><img src="./November%202026/Fri/20/20.png" width="200"></a></td>
+<td><a href="./November%202026/Fri/27"><img src="./November%202026/Fri/27/27.png" width="200"></a></td>
 </tr>
 </table>
 
