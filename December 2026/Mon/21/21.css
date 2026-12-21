@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(#355070 55.3%, #6d597a 0%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+div {
+  margin-top: 20px;
+  width: 160px;
+  height: 80px;
+  position: relative;
+  background: #eaac8b;
+  border-radius: 150px 150px 0%0%;
+  &::after,
+  &::before {
+    content: '';
+    height: 8px;
+    background: #eaac8b;
+    position: absolute;
+  }
+  &::after {
+    width: 120px;
+    top: 95px;
+    left: 20px;
+  }
+  &::before {
+    width: 80px;
+    top: 115px;
+    left: 40px;
+  }
+}
