@@ -21,18 +21,28 @@ Let's see how far CSS can go. 🚀
 <details>
 <summary>📅 December 2026</summary>
 
+### Mon: 21/December
+
+<table>
+<tr>
+<td><a href="./December%202026/Mon/21"><img src="./December%202026/Mon/21/21.png" width="200"></a></td>
+</tr>
+</table>
+
 </details>
 
 <details>
 <summary>📅 November 2026</summary>
 
-### Mon: 02/November, 09/November, 16/November
+### Mon: 02/November, 09/November, 16/November, 23/November, 30/November
 
 <table>
 <tr>
 <td><a href="./November%202026/Mon/02"><img src="./November%202026/Mon/02/02..png" width="200"></a></td>
 <td><a href="./November%202026/Mon/09"><img src="./November%202026/Mon/09/09.png" width="200"></a></td>
 <td><a href="./November%202026/Mon/16"><img src="./November%202026/Mon/16/16.png" width="200"></a></td>
+<td><a href="./November%202026/Mon/23"><img src="./November%202026/Mon/23/23.png" width="200"></a></td>
+<td><a href="./November%202026/Mon/30"><img src="./November%202026/Mon/30/30.png" width="200"></a></td>
 </tr>
 </table>
 
@@ -74,12 +84,13 @@ Let's see how far CSS can go. 🚀
 </tr>
 </table>
 
-### Sat: 07/November, 14/November
+### Sat: 07/November, 14/November, 28/November
 
 <table>
 <tr>
 <td><a href="./November%202026/Sat/07"><img src="./November%202026/Sat/07/07.png" width="200"></a></td>
 <td><a href="./November%202026/Sat/14"><img src="./November%202026/Sat/14/14.png" width="200"></a></td>
+<td><a href="./November%202026/Sat/28"><img src="./November%202026/Sat/28/28.png" width="200"></a></td>
 </tr>
 </table>
 
@@ -107,11 +118,12 @@ Let's see how far CSS can go. 🚀
 </tr>
 </table>
 
-### Tue: 06/October, 20/October, 27/October
+### Tue: 06/October, 13/October, 20/October, 27/October
 
 <table>
 <tr>
 <td><a href="./October%202026/Tue/06"><img src="./October%202026/Tue/06/06.png" width="200"></a></td>
+<td><a href="./October%202026/Tue/13"><img src="./October%202026/Tue/13/13.png" width="200"></a></td>
 <td><a href="./October%202026/Tue/20"><img src="./October%202026/Tue/20/20.png" width="200"></a></td>
 <td><a href="./October%202026/Tue/27"><img src="./October%202026/Tue/27/27.png" width="200"></a></td>
 </tr>
